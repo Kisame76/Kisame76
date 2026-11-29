@@ -1,8 +1,7 @@
 {
-  "generated": "2026-11-28T18:20:57Z",
+  "generated": "2026-11-29T00:42:01Z",
   "contributions": {
     "days": [
-      ["2026-10-30", 65],
       ["2026-10-31", 13],
       ["2026-11-01", 126],
       ["2026-11-02", 89],
@@ -31,9 +30,10 @@
       ["2026-11-25", 154],
       ["2026-11-26", 110],
       ["2026-11-27", 71],
-      ["2026-11-28", 2]
+      ["2026-11-28", 3],
+      ["2026-11-29", 0]
     ],
-    "year": 7259,
+    "year": 7260,
     "streak": 73,
     "longest": 73
   },
@@ -46,14 +46,14 @@
     ["Python", 6.5]
   ],
   "projects": [
-    ["filament-advanced-rich-editor", 12, 9366],
-    ["filament-tree-table", 5, 13895],
-    ["filament-db-table-state", 2, 15851],
+    ["filament-advanced-rich-editor", 12, 9370],
+    ["filament-tree-table", 5, 13899],
+    ["filament-db-table-state", 2, 15874],
     ["drosophila-brain-mlx", 2, null],
     ["minato", 1, null]
   ],
   "upstream": [
-    ["filamentphp/filament", 32594, 1],
+    ["filamentphp/filament", 32599, 1],
     ["cobanov/awesome-fly", 763, 1]
   ]
 }
